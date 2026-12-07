@@ -9,7 +9,7 @@
     { "id": "NDO.Mapping",         "project": "NDO.Mapping/NDO.Mapping/NDO.Mapping.csproj",                          "version": "6.0.0" },
     { "id": "NDO.ProviderFactory", "project": "NDO.ProviderFactory/NDO.ProviderFactory/NDO.ProviderFactory.csproj",  "version": "6.0.0" },
     { "id": "NDO.SchemaGenerator", "project": "NDO.SchemaGenerator/NDO.SchemaGenerator/NDO.SchemaGenerator.csproj",  "version": "6.0.0" },
-    { "id": "NDO.dll",             "project": "NDODLL/NDO.csproj",                                                   "version": "6.0.0" },
+    { "id": "NDO.dll",             "project": "NDODLL/NDO.csproj",                                                   "version": "6.0.1" },
     { "id": "NDO.JsonFormatter",   "project": "NdoJsonFormatter/NdoJsonFormatter/NDO.JsonFormatter.csproj",          "version": "6.0.0" },
     { "id": "ndo.mysql",           "project": "Provider/MySqlNdoProvider/NDO.MySql/NDO.MySql.csproj",                "version": "6.0.0" },
     { "id": "ndo.mysqlconnector",  "project": "Provider/MySqlConnectorProvider/NDO.MySqlConnector/NDO.MySqlConnector.csproj", "version": "6.0.0" },

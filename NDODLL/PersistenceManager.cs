@@ -2023,6 +2023,7 @@ namespace NDO
 			{
 				var memberName = memberExpression.Member.Name;
 				await LoadRelationAsync( parentObject, memberName, hollow, cancellationToken ).ConfigureAwait( false );
+				return;
 			}
 
 			throw new ArgumentException( "Expression must be a property or field." );
